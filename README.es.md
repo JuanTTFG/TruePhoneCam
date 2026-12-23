@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JuanFragoso234/TruePhoneCam/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/JuanFragoso234/TruePhoneCam?label=versión"></a>
+   <a href="https://github.com/JuanFragoso234/TruePhoneCam/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/JuanFragoso234/TruePhoneCam?label=latest%20release"></a>
   <img alt="Plataformas" src="https://img.shields.io/badge/plataformas-Windows%20%7C%20Android-1f6feb">
   <img alt="Android" src="https://img.shields.io/badge/Android-7.0%2B-informational">
   <img alt="Hecho con" src="https://img.shields.io/badge/.NET-8-512bd4?logo=dotnet">
